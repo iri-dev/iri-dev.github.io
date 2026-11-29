@@ -516,6 +516,7 @@ body.home::before { background: var(--bg-glows), var(--bg-base); }
 
 /* Projects: collectible cards */
 .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px; align-items: start; }
+@media (min-width: 1021px) { .cards > .tcg:last-child:nth-child(3n+1) { grid-column: 2; } }
 .tcg {
   position: relative; border-radius: 26px; padding: 12px; color: var(--ink); background: var(--frame, linear-gradient(150deg, #e586fc, #ad46d8));
   box-shadow: var(--shadow-lift); transition: transform .3s cubic-bezier(.3, 1.4, .5, 1); transform: rotate(var(--r, 0deg));
