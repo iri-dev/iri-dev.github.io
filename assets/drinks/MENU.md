@@ -140,61 +140,60 @@ I love chocolate with a warm cinnamon flavor and a little whipped cream. This is
 
 ## My fridge shelf
 
-### Juiced Monster Pacific Punch
+### Juice Monster Pacific Punch
 
-Classic fruit punch · 160 mg caffeine per 500 ml can
+Classic fruit punch · 160 mg caffeine per 16 fl oz can
 
 Bright red, fruity, and exactly the kind of punch I want when I need a little boost.
 
-[Official page](https://www.monsterenergy.com/en-gb/energy-drinks/juiced-monster/pacific-punch/)
+[Official page](https://www.monsterenergy.com/en-us/energy-drinks/juice-monster/pacific-punch/)
 
-### Juiced Monster Pipeline Punch
+### Juice Monster Pipeline Punch
 
-Passion fruit, orange, and guava · 160 mg caffeine per 500 ml can
+Passion fruit, orange, and guava · 160 mg caffeine per 16 fl oz can
 
-Tropical in the best way. A little holiday in a can.
+Tropical in the best way. A little vacation in a can.
 
-[Official page](https://www.monsterenergy.com/en-gb/energy-drinks/juiced-monster/pipeline-punch/)
+[Official page](https://www.monsterenergy.com/en-us/energy-drinks/juice-monster/pipeline-punch/)
 
-### Juiced Monster Mixxd Punch (my number one ♡)
+### Juice Monster Mixxd Punch (my number one ♡)
 
-Tropical punch, with cherry juice in the mix · 160 mg caffeine per 500 ml can
+Tropical punch, with cherry juice in the mix · 160 mg caffeine per can
 
 My number one. A big, juicy punch, and there’s cherry juice in there, which honestly explains everything.
 
-[Official page](https://www.monsterenergy.com/en-gb/energy-drinks/juiced-monster/mixxd-punch/)
 
-### Juiced Monster Mango Loco
+### Juice Monster Mango Loco
 
-A blend of exotic juices, led by mango · 160 mg caffeine per 500 ml can
+A blend of exotic juices, led by mango · 150 mg caffeine per 16 fl oz can
 
 Mango, mango, and more mango. It does exactly what it says on the can.
 
-[Official page](https://www.monsterenergy.com/en-gb/energy-drinks/juiced-monster/mango-loco/)
+[Official page](https://www.monsterenergy.com/en-us/energy-drinks/juice-monster/mango-loco/)
 
 ### Monster Ultra Ultra Rosá
 
-Light and crisp, with a floral finish · zero sugar · 150 mg caffeine per 500 ml can
+Light and crisp, with a floral finish · zero sugar · 150 mg caffeine per 16 fl oz can
 
 My prettier, lighter Monster. Soft, floral, and no sugar.
 
-[Official page](https://www.monsterenergy.com/en-gb/energy-drinks/monster-ultra/zero-sugar-ultra-rosa/)
+[Official page](https://www.monsterenergy.com/en-us/energy-drinks/zero-sugar/ultra-rosa/)
 
-### Pepsi Max Cherry
+### Pepsi Zero Sugar Wild Cherry
 
 Cherry cola · no sugar · Contains caffeine
 
 Cherry-flavored anything gets my attention, so this one never stood a chance.
 
-[Official page](https://carlsbergbritvic.co.uk/products/pepsi/pepsi-max/)
+[Official page](https://www.pepsicoproductfacts.com/Home/product?gtin=00012000170751)
 
-### Pepsi Max Mango
+### Pepsi Zero Sugar Mango
 
 Mango cola · no sugar · Contains caffeine
 
 Mango and cola sound like they shouldn’t work together. They really do.
 
-[Official page](https://carlsbergbritvic.co.uk/products/pepsi/pepsi-max/)
+[Official page](https://www.pepsicoproductfacts.com/Home/product?gtin=00012000206030)
 
 ## After Hours ♡
 

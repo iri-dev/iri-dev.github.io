@@ -24,7 +24,7 @@
       if (label) label.textContent = t === 'dark' ? 'lights on' : 'lights off';
       b.setAttribute('aria-label', t === 'dark' ? 'Turn the lights on (light mode)' : 'Turn the lights off (dark mode)');
     });
-    if (announce) toast(t === 'dark' ? 'lights off… cosy mode ☾' : 'lights on! ☀');
+    if (announce) toast(t === 'dark' ? 'lights off… cozy mode ☾' : 'lights on! ☀');
   }
   function flipTheme(announce) { setTheme(root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark', announce); }
   setTheme(root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light', false);

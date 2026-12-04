@@ -49,7 +49,7 @@
       var b = el('button','case bs-book'); b.type = 'button'; b.id = 'spine-' + p.id; b.dataset.book = p.id;
       b.setAttribute('aria-controls',panel.id); b.setAttribute('aria-expanded','false');
       b.setAttribute('aria-label',p.title + '. Open my little note.');
-      b.style.setProperty('--case',p.colour); b.style.setProperty('--case-ink',p.id === 'frieren' ? '#091b10' : p.ink);
+      b.style.setProperty('--case',p.color); b.style.setProperty('--case-ink',p.id === 'frieren' ? '#091b10' : p.ink);
       b.style.setProperty('--r',p.lean + 'deg');
       var illustration = motif(p.motif); illustration.setAttribute('class','icon');
       var label = el('span','t');

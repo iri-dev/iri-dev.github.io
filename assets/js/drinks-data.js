@@ -209,43 +209,42 @@ window.DRINKS = {
     {
       "id": "pacific-punch",
       "shelf": "top",
-      "maker": "Juiced Monster",
+      "maker": "Juice Monster",
       "name": "Pacific Punch",
       "flavor": "Classic fruit punch",
       "note": "Bright red, fruity, and exactly the kind of punch I want when I need a little boost.",
-      "caffeine": "160 mg caffeine per 500 ml can",
-      "link": "https://www.monsterenergy.com/en-gb/energy-drinks/juiced-monster/pacific-punch/"
+      "caffeine": "160 mg caffeine per 16 fl oz can",
+      "link": "https://www.monsterenergy.com/en-us/energy-drinks/juice-monster/pacific-punch/"
     },
     {
       "id": "pipeline-punch",
       "shelf": "top",
-      "maker": "Juiced Monster",
+      "maker": "Juice Monster",
       "name": "Pipeline Punch",
       "flavor": "Passion fruit, orange, and guava",
-      "note": "Tropical in the best way. A little holiday in a can.",
-      "caffeine": "160 mg caffeine per 500 ml can",
-      "link": "https://www.monsterenergy.com/en-gb/energy-drinks/juiced-monster/pipeline-punch/"
+      "note": "Tropical in the best way. A little vacation in a can.",
+      "caffeine": "160 mg caffeine per 16 fl oz can",
+      "link": "https://www.monsterenergy.com/en-us/energy-drinks/juice-monster/pipeline-punch/"
     },
     {
       "id": "mixxd-punch",
       "shelf": "top",
       "favorite": true,
-      "maker": "Juiced Monster",
+      "maker": "Juice Monster",
       "name": "Mixxd Punch",
       "flavor": "Tropical punch, with cherry juice in the mix",
       "note": "My number one. A big, juicy punch, and there’s cherry juice in there, which honestly explains everything.",
-      "caffeine": "160 mg caffeine per 500 ml can",
-      "link": "https://www.monsterenergy.com/en-gb/energy-drinks/juiced-monster/mixxd-punch/"
+      "caffeine": "160 mg caffeine per can"
     },
     {
       "id": "mango-loco",
       "shelf": "top",
-      "maker": "Juiced Monster",
+      "maker": "Juice Monster",
       "name": "Mango Loco",
       "flavor": "A blend of exotic juices, led by mango",
       "note": "Mango, mango, and more mango. It does exactly what it says on the can.",
-      "caffeine": "160 mg caffeine per 500 ml can",
-      "link": "https://www.monsterenergy.com/en-gb/energy-drinks/juiced-monster/mango-loco/"
+      "caffeine": "150 mg caffeine per 16 fl oz can",
+      "link": "https://www.monsterenergy.com/en-us/energy-drinks/juice-monster/mango-loco/"
     },
     {
       "id": "ultra-rosa",
@@ -254,30 +253,30 @@ window.DRINKS = {
       "name": "Ultra Rosá",
       "flavor": "Light and crisp, with a floral finish · zero sugar",
       "note": "My prettier, lighter Monster. Soft, floral, and no sugar.",
-      "caffeine": "150 mg caffeine per 500 ml can",
-      "link": "https://www.monsterenergy.com/en-gb/energy-drinks/monster-ultra/zero-sugar-ultra-rosa/"
+      "caffeine": "150 mg caffeine per 16 fl oz can",
+      "link": "https://www.monsterenergy.com/en-us/energy-drinks/zero-sugar/ultra-rosa/"
     },
     {
-      "id": "pepsi-max-cherry",
+      "id": "pepsi-zero-cherry",
       "shelf": "bottom",
-      "maker": "Pepsi Max",
-      "name": "Cherry",
-      "tag": "Pepsi Max Cherry",
+      "maker": "Pepsi Zero Sugar",
+      "name": "Wild Cherry",
+      "tag": "Pepsi Zero Cherry",
       "flavor": "Cherry cola · no sugar",
       "note": "Cherry-flavored anything gets my attention, so this one never stood a chance.",
       "caffeine": "Contains caffeine",
-      "link": "https://carlsbergbritvic.co.uk/products/pepsi/pepsi-max/"
+      "link": "https://www.pepsicoproductfacts.com/Home/product?gtin=00012000170751"
     },
     {
-      "id": "pepsi-max-mango",
+      "id": "pepsi-zero-mango",
       "shelf": "bottom",
-      "maker": "Pepsi Max",
+      "maker": "Pepsi Zero Sugar",
       "name": "Mango",
-      "tag": "Pepsi Max Mango",
+      "tag": "Pepsi Zero Mango",
       "flavor": "Mango cola · no sugar",
       "note": "Mango and cola sound like they shouldn’t work together. They really do.",
       "caffeine": "Contains caffeine",
-      "link": "https://carlsbergbritvic.co.uk/products/pepsi/pepsi-max/"
+      "link": "https://www.pepsicoproductfacts.com/Home/product?gtin=00012000206030"
     }
   ],
   "cocktails": [

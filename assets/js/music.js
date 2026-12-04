@@ -2,7 +2,7 @@
    Links come from spotify-config.js. Spotify's player loads only after a visitor chooses it. */
 (function () {
   var cfg = window.SPOTIFY;
-  var COLOURS = ['lilac', 'pink', 'mint', 'sky', 'butter', 'peach'];
+  var COLORS = ['lilac', 'pink', 'mint', 'sky', 'butter', 'peach'];
   var TILT = [-1.5, 1, -.5, 1.5, -1, .5];
   var STICK = [-3, 2, -1, 3, -2, 1, 2];
 
@@ -10,7 +10,7 @@
     list.replaceChildren();
     names.forEach(function (name, i) {
       var li = document.createElement('li');
-      li.className = 'sticker ' + COLOURS[i % COLOURS.length];
+      li.className = 'sticker ' + COLORS[i % COLORS.length];
       li.style.setProperty('--r', STICK[i % STICK.length] + 'deg');
       li.textContent = name;
       list.appendChild(li);

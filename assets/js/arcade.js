@@ -60,25 +60,25 @@
     ctx.arcTo(x, y, x + w, y, r);
     ctx.closePath();
   }
-  function text(str, x, y, size, colour, align, family) {
+  function text(str, x, y, size, color, align, family) {
     ctx.font = '700 ' + size + 'px ' + (family || 'Nunito, sans-serif');
-    ctx.fillStyle = colour;
+    ctx.fillStyle = color;
     ctx.textAlign = align || 'left';
     ctx.textBaseline = 'middle';
     ctx.fillText(str, x, y);
   }
-  function hand(str, x, y, size, colour, align) { text(str, x, y, size, colour, align, 'Caveat, cursive'); }
+  function hand(str, x, y, size, color, align) { text(str, x, y, size, color, align, 'Caveat, cursive'); }
 
   /* Floating words and hearts, shared by both games. */
   var pops = [];
-  function pop(str, x, y, colour) { pops.push({ str: str, x: x, y: y, t: 0, colour: colour || '#d13a87' }); }
+  function pop(str, x, y, color) { pops.push({ str: str, x: x, y: y, t: 0, color: color || '#d13a87' }); }
   function drawPops(dt) {
     for (var i = pops.length - 1; i >= 0; i--) {
       var p = pops[i];
       p.t += dt;
       if (p.t > 1) { pops.splice(i, 1); continue; }
       ctx.globalAlpha = 1 - p.t;
-      hand(p.str, p.x, p.y - p.t * 40, 26, p.colour, 'center');
+      hand(p.str, p.x, p.y - p.t * 40, 26, p.color, 'center');
       ctx.globalAlpha = 1;
     }
   }
@@ -249,7 +249,7 @@
   };
 
   /* ------------------------------------------------------------------ Squash the bugs */
-  var LINE_COLOURS = ['#c99be8', '#f29bc8', '#9adcbc', '#ffd36a', '#9fc8ff'];
+  var LINE_COLORS = ['#c99be8', '#f29bc8', '#9adcbc', '#ffd36a', '#9fc8ff'];
 
   function drawBug(b) {
     ctx.save();
@@ -279,7 +279,7 @@
     }
     ctx.moveTo(-3, -12); ctx.lineTo(-7, -19); ctx.moveTo(3, -12); ctx.lineTo(7, -19);
     ctx.stroke();
-    ctx.beginPath(); ctx.ellipse(0, 3, 9, 12, 0, 0, Math.PI * 2); ctx.fillStyle = b.colour; ctx.fill();
+    ctx.beginPath(); ctx.ellipse(0, 3, 9, 12, 0, 0, Math.PI * 2); ctx.fillStyle = b.color; ctx.fill();
     ctx.strokeStyle = 'rgba(0,0,0,.18)'; ctx.beginPath(); ctx.moveTo(0, -8); ctx.lineTo(0, 15); ctx.stroke();
     ctx.beginPath(); ctx.arc(0, -10, 6, 0, Math.PI * 2); ctx.fillStyle = '#4a2a66'; ctx.fill();
     ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(-2.4, -11, 1.8, 0, Math.PI * 2); ctx.arc(2.4, -11, 1.8, 0, Math.PI * 2); ctx.fill();
@@ -298,7 +298,7 @@
         var n = 1 + Math.floor(Math.random() * 3);
         for (var j = 0; j < n && x < W - 60; j++) {
           var w = rand(36, 90);
-          segs.push({ x: x, w: Math.min(w, W - 34 - x), c: LINE_COLOURS[Math.floor(Math.random() * LINE_COLOURS.length)] });
+          segs.push({ x: x, w: Math.min(w, W - 34 - x), c: LINE_COLORS[Math.floor(Math.random() * LINE_COLORS.length)] });
           x += w + 10;
         }
         lines.push({ y: 92 + i * 40, segs: segs, broken: false });
@@ -321,7 +321,7 @@
       s.bugs.push({
         x: sx, y: sy, tx: seg.x + seg.w / 2, ty: line.y, line: line, angle: 0, step: 0, chew: 0, life: 0,
         v: (feature ? 50 : 45) + Math.min(70, s.squashed * 1.6) + rand(0, 20), feature: feature,
-        colour: ['#a153ce', '#d13a87', '#5fb487'][Math.floor(Math.random() * 3)]
+        color: ['#a153ce', '#d13a87', '#5fb487'][Math.floor(Math.random() * 3)]
       });
     },
     update: function (dt) {
@@ -376,7 +376,7 @@
       });
       s.splats.forEach(function (p) {
         ctx.globalAlpha = 1 - p.t / .6;
-        ctx.fillStyle = p.colour;
+        ctx.fillStyle = p.color;
         for (var a = 0; a < 6; a++) {
           ctx.beginPath();
           ctx.arc(p.x + Math.cos(a) * p.t * 40, p.y + Math.sin(a) * p.t * 40, 3, 0, Math.PI * 2);
@@ -411,7 +411,7 @@
         return null;
       }
       s.squashed += 1;
-      s.splats.push({ x: b.x, y: b.y, t: 0, colour: b.colour });
+      s.splats.push({ x: b.x, y: b.y, t: 0, color: b.color });
       pop(['fixed!', 'squash!', 'gotcha', 'bye bug'][Math.floor(Math.random() * 4)], b.x, b.y);
       if (s.squashed % 10 === 0) {
         var broken = s.lines.filter(function (l) { return l.broken; });

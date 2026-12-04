@@ -1,11 +1,11 @@
 /* Hair references feature other models. Photo metadata and licenses stay with each source. */
 (function () {
   var newPhotos = [
-    { id: '2736553', title: 'violet hiding in the dark', by: 'Maria Geller', page: 'https://www.pexels.com/photo/women-s-black-top-and-purple-hair-2736553/', alt: 'A model with dark hair and deep violet sections through the lengths', caption: "This is the violet-in-the-shadows idea I keep coming back to. I'd ask for a subtle, near-black version.", groups: ['colour', 'dream'] },
-    { id: '15873078', title: 'black-cherry depth', by: 'sebita gatica', page: 'https://www.pexels.com/photo/woman-posing-for-portrait-15873078/', alt: 'A model outdoors with long, deep cherry-red hair and dark roots', caption: "That dark cherry depth is making a very persuasive argument. I'm listening.", groups: ['colour', 'dream'] },
-    { id: '8233662', title: 'wine-red curls', by: 'Simay Akça', page: 'https://www.pexels.com/photo/a-woman-with-curly-hair-and-tattooed-body-8233662/', alt: 'A model with rich burgundy curls and dark roots', caption: "Wine-red curls and a little drama. I'd keep the richness and the shine.", groups: ['colour', 'curls', 'dream'] },
-    { id: '13722646', title: 'inky blue', by: 'Connor Scott McManus', page: 'https://www.pexels.com/photo/portrait-of-a-woman-with-blue-hair-13722646/', alt: 'A model with deep blue hair and bangs in soft indoor light', caption: "I'm saving the inky blue depth, rather than the bangs. I'd ask for a blacker base and a quieter blue reflection.", groups: ['colour', 'dream'] },
-    { id: 'lavender', title: 'silver-lavender daydream', by: 'Kareya Saleh', page: 'https://unsplash.com/photos/purple-haired-woman-in-black-top-leaning-on-wall-tLKOj6cNwe0', source: 'Unsplash', alt: 'A model with long, softly waved silver-lavender hair and darker roots', caption: "Silver-lavender waves. Completely gorgeous, completely a fantasy for now.", groups: ['colour', 'curls', 'dream'] },
+    { id: '2736553', title: 'violet hiding in the dark', by: 'Maria Geller', page: 'https://www.pexels.com/photo/women-s-black-top-and-purple-hair-2736553/', alt: 'A model with dark hair and deep violet sections through the lengths', caption: "This is the violet-in-the-shadows idea I keep coming back to. I'd ask for a subtle, near-black version.", groups: ['color', 'dream'] },
+    { id: '15873078', title: 'black-cherry depth', by: 'sebita gatica', page: 'https://www.pexels.com/photo/woman-posing-for-portrait-15873078/', alt: 'A model outdoors with long, deep cherry-red hair and dark roots', caption: "That dark cherry depth is making a very persuasive argument. I'm listening.", groups: ['color', 'dream'] },
+    { id: '8233662', title: 'wine-red curls', by: 'Simay Akça', page: 'https://www.pexels.com/photo/a-woman-with-curly-hair-and-tattooed-body-8233662/', alt: 'A model with rich burgundy curls and dark roots', caption: "Wine-red curls and a little drama. I'd keep the richness and the shine.", groups: ['color', 'curls', 'dream'] },
+    { id: '13722646', title: 'inky blue', by: 'Connor Scott McManus', page: 'https://www.pexels.com/photo/portrait-of-a-woman-with-blue-hair-13722646/', alt: 'A model with deep blue hair and bangs in soft indoor light', caption: "I'm saving the inky blue depth, rather than the bangs. I'd ask for a blacker base and a quieter blue reflection.", groups: ['color', 'dream'] },
+    { id: 'lavender', title: 'silver-lavender daydream', by: 'Kareya Saleh', page: 'https://unsplash.com/photos/purple-haired-woman-in-black-top-leaning-on-wall-tLKOj6cNwe0', source: 'Unsplash', alt: 'A model with long, softly waved silver-lavender hair and darker roots', caption: "Silver-lavender waves. Completely gorgeous, completely a fantasy for now.", groups: ['color', 'curls', 'dream'] },
     { id: '13865070', title: 'the claw-clip situation', by: 'İlknur Çelik', page: 'https://www.pexels.com/photo/woman-in-striped-long-sleeve-shirt-near-the-sideboard-13865070/', alt: 'A model seen from the side and back with dark hair twisted up in a claw clip', caption: "A claw clip, a few loose pieces, and my hair out of the way. I respect a practical little solution.", groups: ['styling'] },
     { id: '19829520', title: 'up and out of my way', by: 'Oz Art', page: 'https://www.pexels.com/photo/portrait-of-brunette-woman-in-shadow-19829520/', alt: 'A model holding a high dark brunette ponytail in a shadowy studio', caption: "A high ponytail with attitude. I'd like this energy for a busy day.", groups: ['styling', 'brunette'] }
   ];
@@ -26,11 +26,11 @@
     '5157580': ["A loose braid that still looks lovely from the back. I'm saving this for an unhurried morning.", ['styling']],
     '8467968': ["A little black ribbon makes a simple braid feel dressed up. I love that.", ['styling']],
     '3065208': ["Pinned-back waves and curls: pretty, romantic, and out of my face. I'd borrow the styling, not the lighter color.", ['styling', 'curls']],
-    '15212472': ["Purple AND blue. My sensible brunette plans are suddenly very quiet.", ['colour', 'dream']],
-    '30313423': ["A bright orange-red bob with bangs. I admire the commitment; I'd need a long conversation before trying this.", ['colour', 'layers', 'dream']]
+    '15212472': ["Purple AND blue. My sensible brunette plans are suddenly very quiet.", ['color', 'dream']],
+    '30313423': ["A bright orange-red bob with bangs. I admire the commitment; I'd need a long conversation before trying this.", ['color', 'layers', 'dream']]
   };
   if (window.BEAUTY) {
-    window.BEAUTY.groups.hair = [['brunette','Brunette'], ['curls','Waves & curls'], ['layers','Haircuts & layers'], ['styling','Updos & braids'], ['colour','Color experiments'], ['dream','Dream looks']];
+    window.BEAUTY.groups.hair = [['brunette','Brunette'], ['curls','Waves & curls'], ['layers','Haircuts & layers'], ['styling','Updos & braids'], ['color','Color experiments'], ['dream','Dream looks']];
     window.BEAUTY.photos.forEach(function (p) { if (p.tab === 'hair' && captions[p.id]) { p.caption = captions[p.id][0]; p.groups = captions[p.id][1]; } });
     window.BEAUTY.photos = window.BEAUTY.photos.concat(newPhotos);
   }

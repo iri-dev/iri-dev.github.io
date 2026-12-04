@@ -42,17 +42,17 @@
   }
   function valid(state) {
     return state && typeof state === 'object' && !Array.isArray(state) &&
-      typeof state.colour === 'string' && typeof state.finish === 'string' && typeof state.art === 'string' &&
-      Object.hasOwn(data.colours, state.colour) && data.shapes.includes(state.shape) &&
+      typeof state.color === 'string' && typeof state.finish === 'string' && typeof state.art === 'string' &&
+      Object.hasOwn(data.colors, state.color) && data.shapes.includes(state.shape) &&
       typeof state.length === 'number' && Object.hasOwn(data.lengths, state.length) &&
       Object.hasOwn(data.finishes, state.finish) && Object.hasOwn(data.art, state.art);
   }
-  function copy(state) { return { colour: state.colour, shape: state.shape, length: state.length, finish: state.finish, art: state.art }; }
-  function describe(state) { return state.colour + ' · ' + data.lengths[state.length] + ' ' + state.shape + ' · ' + data.finishes[state.finish] + (state.art === 'none' ? '' : ' · ' + data.art[state.art]); }
+  function copy(state) { return { color: state.color, shape: state.shape, length: state.length, finish: state.finish, art: state.art }; }
+  function describe(state) { return state.color + ' · ' + data.lengths[state.length] + ' ' + state.shape + ' · ' + data.finishes[state.finish] + (state.art === 'none' ? '' : ' · ' + data.art[state.art]); }
   function render(state, label) {
     if (!valid(state)) throw new TypeError('Invalid nail design');
     var prefix = 'ns-art-' + (++sequence) + '-';
-    var colour = data.colours[state.colour];
+    var color = data.colors[state.color];
     var svg = el('svg', { xmlns: NS, viewBox: '0 0 440 230', role: 'img', 'aria-label': label || 'Illustration of five press-on nails: ' + describe(state) });
     var defs = el('defs', {}, svg);
     function gradient(name, stops, attrs) {
@@ -63,16 +63,16 @@
     }
     var silver = gradient('silver', [[0, '#7d859a'], [.23, '#f8f9ff'], [.47, '#afb9ce'], [.7, '#fff'], [1, '#8791a8']]);
     var pearl = gradient('pearl', [[0, '#dfd9e8'], [.3, '#fffaf5'], [.6, '#f1d9ec'], [.8, '#f9fcff'], [1, '#c5c8df']], { y2: '100%' });
-    var fill = gradient('body', [[0, tint(colour, -.26)], [.2, colour], [.55, tint(colour, .16)], [.8, colour], [1, tint(colour, -.3)]]);
-    if (state.finish === 'chrome') fill = gradient('chrome', [[0, tint(colour, -.23)], [.16, tint(colour, .45)], [.32, '#f7eef9'], [.42, colour], [.57, tint(colour, .66)], [.7, '#f5ecf4'], [.86, colour], [1, tint(colour, -.25)]], { x2: '85%', y2: '35%' });
-    if (state.finish === 'ombre') fill = gradient('ombre', [[0, colour], [1, tint(colour, .84)]], { x2: '0%', y2: '100%' });
-    if (state.finish === 'matte') fill = gradient('matte', [[0, tint(colour, -.12)], [.5, tint(colour, .13)], [1, tint(colour, -.15)]]);
-    if (state.finish === 'jelly') fill = gradient('jelly', [[0, tint(colour, .1)], [.5, tint(colour, .58)], [1, tint(colour, .16)]]);
-    if (state.finish === 'pearl') fill = gradient('pearl-body', [[0, tint(colour, .12)], [.22, tint(colour, .62)], [.42, '#f5e9f1'], [.64, tint(colour, .28)], [.78, '#f8f1f8'], [1, colour]], { x2: '80%', y2: '100%' });
-    if (state.finish === 'cat-eye') fill = gradient('cat-eye', [[0, tint(colour, -.6)], [.3, colour], [.44, tint(colour, .23)], [.51, tint(colour, .72)], [.56, '#d4c4ec'], [.63, tint(colour, .3)], [.77, colour], [1, tint(colour, -.55)]], { x2: '100%', y2: '55%' });
+    var fill = gradient('body', [[0, tint(color, -.26)], [.2, color], [.55, tint(color, .16)], [.8, color], [1, tint(color, -.3)]]);
+    if (state.finish === 'chrome') fill = gradient('chrome', [[0, tint(color, -.23)], [.16, tint(color, .45)], [.32, '#f7eef9'], [.42, color], [.57, tint(color, .66)], [.7, '#f5ecf4'], [.86, color], [1, tint(color, -.25)]], { x2: '85%', y2: '35%' });
+    if (state.finish === 'ombre') fill = gradient('ombre', [[0, color], [1, tint(color, .84)]], { x2: '0%', y2: '100%' });
+    if (state.finish === 'matte') fill = gradient('matte', [[0, tint(color, -.12)], [.5, tint(color, .13)], [1, tint(color, -.15)]]);
+    if (state.finish === 'jelly') fill = gradient('jelly', [[0, tint(color, .1)], [.5, tint(color, .58)], [1, tint(color, .16)]]);
+    if (state.finish === 'pearl') fill = gradient('pearl-body', [[0, tint(color, .12)], [.22, tint(color, .62)], [.42, '#f5e9f1'], [.64, tint(color, .28)], [.78, '#f8f1f8'], [1, color]], { x2: '80%', y2: '100%' });
+    if (state.finish === 'cat-eye') fill = gradient('cat-eye', [[0, tint(color, -.6)], [.3, color], [.44, tint(color, .23)], [.51, tint(color, .72)], [.56, '#d4c4ec'], [.63, tint(color, .3)], [.77, color], [1, tint(color, -.55)]], { x2: '100%', y2: '55%' });
     if (state.finish === 'velvet') {
       var velvet = el('radialGradient', { id: prefix + 'velvet', cx: '42%', cy: '35%', r: '75%' }, defs);
-      [[0, tint(colour, .7)], [.45, tint(colour, .26)], [1, tint(colour, -.45)]].forEach(function (st) { el('stop', { offset: st[0], 'stop-color': st[1] }, velvet); });
+      [[0, tint(color, .7)], [.45, tint(color, .26)], [1, tint(color, -.45)]].forEach(function (st) { el('stop', { offset: st[0], 'stop-color': st[1] }, velvet); });
       fill = 'url(#' + prefix + 'velvet)';
     }
     var shadow = el('filter', { id: prefix + 'shadow', x: '-50%', y: '-20%', width: '200%', height: '160%' }, defs);
@@ -86,7 +86,7 @@
       var clip = el('clipPath', { id: clipId }, defs);
       el('path', { d: d }, clip);
       el('ellipse', { cx: w / 2, cy: L + 2, rx: w * .47, ry: 5, fill: '#75647f', opacity: '.1' }, group);
-      el('path', { d: d, fill: fill, 'fill-opacity': state.finish === 'jelly' ? '.68' : '1', stroke: tint(colour, -.25), 'stroke-width': '.8', filter: 'url(#' + prefix + 'shadow)' }, group);
+      el('path', { d: d, fill: fill, 'fill-opacity': state.finish === 'jelly' ? '.68' : '1', stroke: tint(color, -.25), 'stroke-width': '.8', filter: 'url(#' + prefix + 'shadow)' }, group);
       var inner = el('g', { 'clip-path': 'url(#' + clipId + ')' }, group);
       if (['glitter', 'cat-eye', 'velvet'].includes(state.finish)) {
         var count = state.finish === 'glitter' ? 100 : 65;
@@ -97,7 +97,7 @@
       }
       if (['french tip', 'micro french', 'gradient french'].includes(state.art)) {
         var depth = state.art === 'micro french' ? .1 : .29;
-        el('path', { d: 'M-2 -2H' + (w + 2) + 'V' + (L * depth) + 'Q' + (w / 2) + ' ' + (L * depth * .5) + ' -2 ' + (L * depth) + 'Z', fill: state.art === 'micro french' ? pearl : state.art === 'gradient french' ? gradient('tip-' + i, [[0, tint(colour, .85)], [1, '#bd9fe2']], { x2: '0%', y2: '100%' }) : '#fffaf5' }, inner);
+        el('path', { d: 'M-2 -2H' + (w + 2) + 'V' + (L * depth) + 'Q' + (w / 2) + ' ' + (L * depth * .5) + ' -2 ' + (L * depth) + 'Z', fill: state.art === 'micro french' ? pearl : state.art === 'gradient french' ? gradient('tip-' + i, [[0, tint(color, .85)], [1, '#bd9fe2']], { x2: '0%', y2: '100%' }) : '#fffaf5' }, inner);
       } else if (state.art === 'hearts') {
         el('path', { d: heartD(w / 2, L * .55, w * .2), fill: '#fff5fb' }, inner);
       } else if (state.art === 'sparkles' || state.art === 'celestial') {

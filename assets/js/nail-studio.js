@@ -37,7 +37,7 @@
     copy.append(el('h5', '', p.name), el('p', 'ns-set-description', p.description));
     var swatches = el('div', 'ns-set-swatches');
     swatches.setAttribute('aria-label', 'Design colors: ' + p.swatches.join(', '));
-    p.swatches.forEach(function (colour) { var swatch = el('span'); swatch.style.backgroundColor = colour; swatch.setAttribute('aria-hidden', 'true'); swatches.append(swatch); });
+    p.swatches.forEach(function (color) { var swatch = el('span'); swatch.style.backgroundColor = color; swatch.setAttribute('aria-hidden', 'true'); swatches.append(swatch); });
     var tryButton = button('Try this set ↗', 'ns-link');
     tryButton.dataset.loadNail = p.id;
     tryButton.setAttribute('aria-label', 'Load ' + p.name + ' into the nail designer');
@@ -58,7 +58,7 @@
     var p = matchingPreset(state);
     root.querySelector('[data-nail-design-name]').textContent = p ? p.name : 'A little something I made';
     root.querySelector('[data-nail-design-note]').textContent = p ? p.note : 'Your colors, your shape, your tiny masterpiece. Keep playing until it feels like you.';
-    root.querySelector('[data-nail-color-name]').textContent = ' / ' + state.colour;
+    root.querySelector('[data-nail-color-name]').textContent = ' / ' + state.color;
     presetButtons.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', String(!!p && b.dataset.nailPreset === p.id)); });
 
   }

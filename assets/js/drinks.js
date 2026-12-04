@@ -80,7 +80,8 @@
     canCard.querySelector('[data-can-note]').textContent = can.note;
     canCard.querySelector('[data-can-caffeine]').textContent = can.caffeine;
     var link = canCard.querySelector('[data-can-link]');
-    link.href = can.link; link.setAttribute('aria-label', 'Official ' + can.maker + ' ' + can.name + ' page (opens in a new tab)');
+    link.hidden = !can.link;
+    if (can.link) { link.href = can.link; link.setAttribute('aria-label', 'Official ' + can.maker + ' ' + can.name + ' page (opens in a new tab)'); }
     canCard.classList.remove('d-pop'); void canCard.offsetWidth; canCard.classList.add('d-pop');
   }
   data.cans.forEach(function (can) {

@@ -128,7 +128,7 @@
     box.querySelector('.lb-caption').textContent = p.caption;
     var dl = box.querySelector('.lb-details');
     dl.replaceChildren();
-    [['color', p.colour], ['shape', p.shape], ['finish', p.finish]].forEach(function (row) {
+    [['color', p.color], ['shape', p.shape], ['finish', p.finish]].forEach(function (row) {
       if (!row[1]) return;
       var dt = document.createElement('dt'), dd = document.createElement('dd');
       dt.textContent = row[0];

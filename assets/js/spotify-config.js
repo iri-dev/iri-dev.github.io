@@ -15,7 +15,7 @@ window.SPOTIFY = {
     { title: 'Bad for Me', artist: 'VOILÀ', honorable: true }
   ],
 
-  /* A few songs copied from the public Iri Approved playlist (24 October 2026). Swap them for real favourites any time. */
+  /* A few songs copied from the public Iri Approved playlist (October 24, 2026). Swap them for real favorites any time. */
   picks: {
     from: 'Iri Approved',
     songs: [

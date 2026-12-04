@@ -13,10 +13,10 @@
     parent.append(b);
     return b;
   }
-  Object.keys(data.colours).forEach(function (colour) {
-    var b = button('', 'colour', colour, root.querySelector('[data-nail-colours]'));
-    b.className = 'polish'; b.setAttribute('aria-label', colour); b.title = colour;
-    b.style.setProperty('--polish', data.colours[colour]); b.append(document.createElement('span'));
+  Object.keys(data.colors).forEach(function (color) {
+    var b = button('', 'color', color, root.querySelector('[data-nail-colors]'));
+    b.className = 'polish'; b.setAttribute('aria-label', color); b.title = color;
+    b.style.setProperty('--polish', data.colors[color]); b.append(document.createElement('span'));
   });
   [['shape', data.shapes.map(function (v) { return [v, v]; })], ['len', Object.entries(data.lengths).sort(function (a, b) { return Number(a[0]) - Number(b[0]); })], ['finish', Object.entries(data.finishes)], ['art', Object.entries(data.art)]].forEach(function (group) {
     var list = root.querySelector('[data-nail-options="' + group[0] + '"]');
@@ -25,16 +25,16 @@
   function draw() {
     card.replaceChildren(renderer.render(state));
     document.getElementById('nail-caption').textContent = renderer.describe(state) + ' ♡';
-    [['colour', 'colour'], ['shape', 'shape'], ['len', 'length'], ['finish', 'finish'], ['art', 'art']].forEach(function (pair) {
+    [['color', 'color'], ['shape', 'shape'], ['len', 'length'], ['finish', 'finish'], ['art', 'art']].forEach(function (pair) {
       root.querySelectorAll('[data-' + pair[0] + ']').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset[pair[0]] === String(state[pair[1]]))); });
     });
     root.dispatchEvent(new CustomEvent('nailchange', { detail: renderer.copy(state) }));
   }
   root.addEventListener('click', function (event) {
-    var b = event.target.closest('[data-colour], [data-shape], [data-len], [data-finish], [data-art]');
+    var b = event.target.closest('[data-color], [data-shape], [data-len], [data-finish], [data-art]');
     if (!b || !root.contains(b)) return;
     var next = renderer.copy(state);
-    [['colour', 'colour'], ['shape', 'shape'], ['len', 'length'], ['finish', 'finish'], ['art', 'art']].forEach(function (pair) {
+    [['color', 'color'], ['shape', 'shape'], ['len', 'length'], ['finish', 'finish'], ['art', 'art']].forEach(function (pair) {
       if (b.hasAttribute('data-' + pair[0])) next[pair[1]] = pair[1] === 'length' ? Number(b.dataset[pair[0]]) : b.dataset[pair[0]];
     });
     if (!renderer.valid(next)) return;
@@ -42,7 +42,7 @@
   });
   function pick(list) { return list[Math.floor(Math.random() * list.length)]; }
   document.getElementById('nail-random').addEventListener('click', function () {
-    state = { colour: pick(Object.keys(data.colours)), shape: pick(data.shapes), length: Number(pick(Object.keys(data.lengths))), finish: pick(Object.keys(data.finishes)), art: pick(Object.keys(data.art)) };
+    state = { color: pick(Object.keys(data.colors)), shape: pick(data.shapes), length: Number(pick(Object.keys(data.lengths))), finish: pick(Object.keys(data.finishes)), art: pick(Object.keys(data.art)) };
     draw();
   });
   window.NAIL_DESIGNER = {
