@@ -95,7 +95,7 @@ window.KITCHEN = {
           "Crispy chicken, fresh salad, and a creamy garlic sauce, all tucked into a wrap. I like lunch that gives me something to look forward to."
         ],
         [
-          "What makes it lovely",
+          "What makes it special",
           "The crunch is the whole point for me. I’d want plenty of lettuce, a warm tortilla, and a little garlic sauce for dipping."
         ]
       ],
@@ -174,8 +174,8 @@ window.KITCHEN = {
       "I refuse to make a beautiful bowl of rice and leave it lonely."
     ],
     [
-      "A proper lunch counts",
-      "I’m allowed to make myself something lovely in the middle of an ordinary day."
+      "A real lunch counts",
+      "I’m allowed to make myself something nice in the middle of an ordinary day."
     ],
     [
       "My kitchen, my soundtrack",

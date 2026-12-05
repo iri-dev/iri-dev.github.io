@@ -81,6 +81,6 @@ window.NAIL_STUDIO = {
     ["Next set I'd choose", "Lavender chrome, medium almond, super glossy. Pretty enough that I'd keep looking at my hands."],
     ['Something I want to experiment with', 'Little hand-painted flowers, silver star details, and more interesting French tips.'],
     ['My impractical dream', 'Long midnight-black stilettos with tiny silver stars. I might have to relearn how to type.'],
-    ['My comfort manicure', 'Short, glossy, milky-pink nails. Simple, clean, and lovely.']
+    ['My comfort manicure', 'Short, glossy, milky-pink nails. Simple, clean, and pretty.']
   ]
 };

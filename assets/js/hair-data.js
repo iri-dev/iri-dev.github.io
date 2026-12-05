@@ -23,7 +23,7 @@
     '19963062': ["A cloud of beautiful natural curls. I'm saving the volume and texture, not pretending mine behaves exactly like this.", ['curls']],
     '17163786': ["I love this smooth, nearly straight finish and the soft bend at the ends. Every strand has a plan.", ['brunette', 'layers']],
     '17164030': ["This bouncy brunette blowout is the assignment. I'd ask my stylist to adapt the layers to my current length.", ['brunette', 'layers', 'dream']],
-    '5157580': ["A loose braid that still looks lovely from the back. I'm saving this for an unhurried morning.", ['styling']],
+    '5157580': ["A loose braid that still looks pretty from the back. I'm saving this for an unhurried morning.", ['styling']],
     '8467968': ["A little black ribbon makes a simple braid feel dressed up. I love that.", ['styling']],
     '3065208': ["Pinned-back waves and curls: pretty, romantic, and out of my face. I'd borrow the styling, not the lighter color.", ['styling', 'curls']],
     '15212472': ["Purple AND blue. My sensible brunette plans are suddenly very quiet.", ['color', 'dream']],

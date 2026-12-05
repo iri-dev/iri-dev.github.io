@@ -64,7 +64,7 @@ Give me a world full of things to discover and the freedom to build whatever I w
 - [Official title page](https://www.stardewvalley.net/)
 - Game/story credit: © ConcernedApe
 
-A tiny farm, flowers everywhere, cozy music, and absolutely no reason to rush. Sometimes I want a game that just lets me exist somewhere lovely.
+A tiny farm, flowers everywhere, cozy music, and absolutely no reason to rush. Sometimes I want a game that just lets me exist somewhere beautiful.
 
 ### Steins;Gate
 

@@ -40,7 +40,7 @@ window.PERFUME_VANITY = {
       "description": "That little red bottle has absolutely no business being this pretty. Sweet, dark, and a little dramatic. I love perfumes that have some personality.",
       "occasion": "Late nights · black clothes · a louder playlist",
       "detail": "The deep red apple-shaped bottle. A little forbidden-fruit drama.",
-      "verdict": "Sweet with a proper dark side.",
+      "verdict": "Sweet with a real dark side.",
       "source": "https://www.dior.com/en_us/beauty/products/hypnotic-poison-eau-de-toilette-Y0063401.html",
       "art": {
         "src": "assets/img/perfume/poison.svg",
@@ -111,7 +111,7 @@ window.PERFUME_VANITY = {
         "Vanilla orchid",
         "Musk"
       ],
-      "description": "Proof that a perfume doesn't need an outrageous price tag to be lovely. Sweet, cozy, and ridiculously easy to love. Also, the bottle is adorable.",
+      "description": "Proof that a perfume doesn't need an outrageous price tag to be gorgeous. Sweet, cozy, and ridiculously easy to love. Also, the bottle is adorable.",
       "occasion": "Cozy days · soft sweaters · absolutely no plans",
       "detail": "A little blue bottle sitting in a cloud. It makes me smile.",
       "verdict": "Affordable favorites belong on the good shelf, too.",
@@ -358,7 +358,7 @@ window.PERFUME_VANITY = {
         "Amber accord",
         "White musk"
       ],
-      "description": "The bottle is clever, the scent sounds lovely, and I want to know whether it's actually as special as people say.",
+      "description": "The bottle is clever, the scent sounds beautiful, and I want to know whether it's actually as special as people say.",
       "occasion": "A future white-floral test",
       "detail": "That sideways triangle. Clever packaging gets me every time.",
       "verdict": "Need to smell. The hype isn't making the decision for me.",
@@ -407,7 +407,7 @@ window.PERFUME_VANITY = {
       ],
       "description": "Pretty, delicate, understated. But is it memorable enough for me? That's what I want to find out.",
       "occasion": "A future fresh-fruit detour",
-      "detail": "Pear and freesia sound lovely together. I want to see whether quiet can still surprise me.",
+      "detail": "Pear and freesia sound beautiful together. I want to see whether quiet can still surprise me.",
       "verdict": "Worth exploring, before I get attached to the idea.",
       "source": "https://www.jomalone.com/product/25946/12553/colognes/english-pear-freesia-cologne",
       "art": {

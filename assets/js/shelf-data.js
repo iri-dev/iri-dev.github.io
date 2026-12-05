@@ -42,7 +42,7 @@ window.IRIS_BOOKSHELF = [
   },
   {
     id: 'stardew', title: 'Stardew Valley', subtitle: 'A Little Peace and Quiet', type: 'Game', row: 1,
-    note: 'A tiny farm, flowers everywhere, cozy music, and absolutely no reason to rush. Sometimes I want a game that just lets me exist somewhere lovely.',
+    note: 'A tiny farm, flowers everywhere, cozy music, and absolutely no reason to rush. Sometimes I want a game that just lets me exist somewhere beautiful.',
     tags: ['cozy', 'nature', 'peaceful'], detail: 'Flowers, a little green space, and the idea of a day that doesn\'t need to be hurried.',
     motif: 'flower', binding: 'face', color: '#e9dfbd', ink: '#465a3f', height: 256, lean: 1,
     art: {"src":"assets/img/shelf/stardew.svg","alt":"Rolling green fields, wildflowers, a fence, and a winding path. An original mood postcard for my Stardew Valley note.","caption":"A little mood sketch for my Stardew Valley note."},

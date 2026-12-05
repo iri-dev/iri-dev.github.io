@@ -66,7 +66,7 @@ I like cinnamon, cardamom, and that warm spiced flavor, even in a cold glass. Th
 
 Espresso · Vanilla · Milk
 
-I like a creamy iced coffee with a soft vanilla sweetness. A slow morning and a tall glass of this sound lovely together.
+I like a creamy iced coffee with a soft vanilla sweetness. A slow morning and a tall glass of this sound perfect together.
 
 *I love watching the espresso fall through the milk. It’s the little things.*
 
@@ -207,7 +207,7 @@ Sweet almond amaretto, tart lemon, and cherry, shaken until there’s a soft foa
 
 #### The flavors I love
 
-Almond, cherry, and a little sharp lemon are such a lovely combination. I’d want the cherry to come through clearly.
+Almond, cherry, and a little sharp lemon are such a great combination. I’d want the cherry to come through clearly.
 
 #### My kind of evening
 
@@ -257,7 +257,7 @@ Rum · Mint · Lime
 
 Fresh mint, lime, a little sugar, and white rum over crushed ice, topped with soda.
 
-*Sometimes I just want something fresh and lovely.*
+*Sometimes I just want something fresh and bright.*
 
 #### My refreshing choice
 

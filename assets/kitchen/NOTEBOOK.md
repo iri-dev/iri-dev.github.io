@@ -86,7 +86,7 @@ Crunchy oven-baked chicken, fresh salad, and a creamy little garlic sauce.
 
 Crispy chicken, fresh salad, and a creamy garlic sauce, all tucked into a wrap. I like lunch that gives me something to look forward to.
 
-### What makes it lovely
+### What makes it special
 
 The crunch is the whole point for me. I’d want plenty of lettuce, a warm tortilla, and a little garlic sauce for dipping.
 

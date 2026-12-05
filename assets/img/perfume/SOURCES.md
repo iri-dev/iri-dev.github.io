@@ -49,7 +49,7 @@ Hair done, nails done, favorite outfit on. This is the kind of fragrance I pick 
 - Notes: Lavender, Pear, Coconut, Praline, Vanilla orchid, Musk.
 - [Official fragrance source](https://arianagrandefragrances.com/products/cloud)
 
-Proof that a perfume doesn't need an outrageous price tag to be lovely. Sweet, cozy, and ridiculously easy to love. Also, the bottle is adorable.
+Proof that a perfume doesn't need an outrageous price tag to be gorgeous. Sweet, cozy, and ridiculously easy to love. Also, the bottle is adorable.
 
 ### Marc Jacobs — Daisy Eau So Fresh
 
@@ -139,7 +139,7 @@ I've heard this is one of those perfumes people either adore or absolutely canno
 - Notes: Neroli bud, Amber accord, White musk.
 - [Official fragrance source](https://www.prada-beauty.com/fragrance/paradoxe/paradoxe-eau-de-parfum/3614273760713.html)
 
-The bottle is clever, the scent sounds lovely, and I want to know whether it's actually as special as people say.
+The bottle is clever, the scent sounds beautiful, and I want to know whether it's actually as special as people say.
 
 ### Maison Margiela — REPLICA Lazy Sunday Morning
 

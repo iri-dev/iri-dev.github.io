@@ -80,7 +80,7 @@ window.DRINKS = {
         "title": "Iced vanilla latte",
         "label": "Creamy and simple",
         "tags": "Espresso · Vanilla · Milk",
-        "description": "I like a creamy iced coffee with a soft vanilla sweetness. A slow morning and a tall glass of this sound lovely together.",
+        "description": "I like a creamy iced coffee with a soft vanilla sweetness. A slow morning and a tall glass of this sound perfect together.",
         "note": "I love watching the espresso fall through the milk. It’s the little things.",
         "image": "assets/art/drinks/vanilla-latte.svg",
         "alt": "Illustration of an iced vanilla latte with espresso swirling through milk and ice"
@@ -294,7 +294,7 @@ window.DRINKS = {
       "journal": [
         [
           "The flavors I love",
-          "Almond, cherry, and a little sharp lemon are such a lovely combination. I’d want the cherry to come through clearly."
+          "Almond, cherry, and a little sharp lemon are such a great combination. I’d want the cherry to come through clearly."
         ],
         [
           "My kind of evening",
@@ -354,7 +354,7 @@ window.DRINKS = {
       "tags": "Rum · Mint · Lime",
       "occasion": "A warm evening outside",
       "description": "Fresh mint, lime, a little sugar, and white rum over crushed ice, topped with soda.",
-      "note": "Sometimes I just want something fresh and lovely.",
+      "note": "Sometimes I just want something fresh and bright.",
       "image": "assets/art/drinks/mojito.svg",
       "alt": "Illustration of a mojito in a tall glass with crushed ice, mint, lime, and a straw",
       "journal": [
